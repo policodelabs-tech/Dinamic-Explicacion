@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Panels | Policode Labs</title>
+    <link rel="icon" type="image/png" href="Isologo-Dynamic-Panels.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-left">
+        <a href="https://policodelabs.com" target="_blank" class="logo-cuadrado" title="Policode Labs">
+            <img src="Cuadro-Policode-Labs.png" alt="Policode Labs">
+        </a>
+        <div class="nav-divider"></div>
+        <img src="web-Logo-Dynamic-Panels-v1.png" alt="Dynamic Panels" class="img-logo-dynamic">
+    </div>
+    <ul>
+        <li><a href="#proyecto" class="nav-link">El Proyecto</a></li>
+        <li><a href="#gestion" class="nav-link">Gestión</a></li>
+        <li><a href="#suscripciones" class="nav-link">Planes</a></li>
+    </ul>
+    <div class="nav-right">
+        <button id="btn-tema" class="btn-toggle-tema" title="Cambiar tema">☀️</button>
+        <a href="#" class="link-iniciar" id="link-login-nav">Iniciar sesión</a>
+        <a href="#suscripciones" class="btn-nav-naranja">Suscripción</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="proyecto">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb"></div>
+    <div class="hero-content">
+        <div class="badge-policode">
+            <span class="badge-dot"></span>
+            Respaldado por <strong>Policode Labs</strong>
+        </div>
+        <h1 class="hero-title">
+            El motor que impulsa<br>
+            <em>tu operatividad.</em>
+        </h1>
+        <p class="hero-subtitle">
+            Sincroniza inventario, empodera a tu personal y obtén reportes automáticos en tiempo real. La plataforma definitiva para escalar sin fricciones.
+        </p>
+        <div class="hero-buttons">
+            <button class="btn-hero-primary" id="btn-crear">Comenzar ahora</button>
+            <button class="btn-hero-outline" id="btn-iniciar">Acceder a mi panel</button>
+        </div>
+    </div>
+    <div class="hero-stats">
+        <div class="stat-item">
+            <div class="stat-num">3</div>
+            <div class="stat-label">Módulos de gestión</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">Escalabilidad</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-num">24/7</div>
+            <div class="stat-label">Datos en tiempo real</div>
+        </div>
+    </div>
+</header>
+
+<!-- FEATURES -->
+<main class="content-sections" id="gestion">
+    <div class="section-eyebrow">
+        <div class="eyebrow-chip">Gestión Integral</div>
+        <h2 class="eyebrow-title">Cada rol. Cada proceso.<br>Un solo sistema.</h2>
+    </div>
+
+    <section class="feature-showcase">
+        <div class="feature-text">
+            <h3 class="feature-label">Roles Inteligentes</h3>
+            <h2>Gestión de Personal Especializada</h2>
+            <p>Otorga a cada miembro de tu equipo exactamente las herramientas que necesita. Interfaz limpia y enfocada para eliminar errores operativos.</p>
+            <ul class="feature-bullets">
+                <li><strong>Cajero:</strong> Módulo de punto de venta rápido y arqueos de caja en segundos.</li>
+                <li><strong>Almacenista:</strong> Entradas y salidas mediante escaneo o registro ágil.</li>
+                <li><strong>Repartidor:</strong> Integración directa para seguimiento de rutas en campo.</li>
+            </ul>
+        </div>
+        <div class="feature-visual">
+            <div class="feature-accent"></div>
+            <div class="mockup-frame">
+                <img src="CP 1 DIN.png" alt="Gestión de Personal">
+            </div>
+        </div>
+    </section>
+
+    <section class="feature-showcase reverse">
+        <div class="feature-text">
+            <h3 class="feature-label">Control Total</h3>
+            <h2>Gestión de Inventario Precisa</h2>
+            <p>Se acabaron las mermas invisibles y el desabastecimiento. Controla tu stock en múltiples sucursales con actualizaciones al milisegundo.</p>
+            <ul class="feature-bullets">
+                <li>Sincronización en tiempo real con los puntos de venta.</li>
+                <li>Alertas automáticas de stock crítico.</li>
+                <li>Trazabilidad completa de movimientos.</li>
+            </ul>
+        </div>
+        <div class="feature-visual">
+            <div class="feature-accent"></div>
+            <div class="mockup-frame">
+                <img src="CAP 2 DIN.png" alt="Gestión de Inventario">
+            </div>
+        </div>
+    </section>
+
+    <section class="feature-showcase">
+        <div class="feature-text">
+            <h3 class="feature-label">Data Analytics</h3>
+            <h2>Reportes y Métricas Automáticas</h2>
+            <p>Los datos crudos se convierten en decisiones inteligentes. Nuestro dashboard analítico compila toda la información de tu negocio.</p>
+            <ul class="feature-bullets">
+                <li>Gráficos de rendimiento de ventas diarios y semanales.</li>
+                <li>Cálculo de tiempos promedio de entrega.</li>
+                <li>Exportación de reportes operativos con un clic.</li>
+            </ul>
+        </div>
+        <div class="feature-visual">
+            <div class="feature-accent"></div>
+            <div class="mockup-frame">
+                <img src="CAP3 DIN.png" alt="Dashboard y Métricas">
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- PRICING -->
+<section id="suscripciones" class="pricing-section">
+    <div class="pricing-header">
+        <div class="eyebrow-chip">Planes</div>
+        <h2>Elige el plan<br>perfecto para ti</h2>
+        <p>Escala tu infraestructura con Dynamic Panels. Sin contratos forzosos.</p>
+    </div>
+    <div class="pricing-cards">
+        <div class="pricing-card">
+            <div class="plan-name">Crecimiento +</div>
+            <div class="plan-price"><sup>$</sup>499</div>
+            <div class="plan-period">MXN / mes</div>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+                <li>Personaliza la interfaz de tu empresa</li>
+                <li>Disponibilidad de 3 negocios</li>
+                <li>Hasta 10 empleados por negocio</li>
+                <li>Gestión con IA sencilla</li>
+            </ul>
+            <button class="btn-plan">Elegir Plan</button>
+        </div>
+        <div class="pricing-card popular">
+            <div class="badge-popular">Más Elegido</div>
+            <div class="plan-name">Crecimiento PRO</div>
+            <div class="plan-price"><sup>$</sup>899</div>
+            <div class="plan-period">MXN / mes</div>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+                <li>Personaliza la interfaz de tu empresa</li>
+                <li>Disponibilidad de 5 negocios</li>
+                <li>Hasta 20 empleados por negocio</li>
+                <li>Gestión con IA más avanzada</li>
+            </ul>
+            <button class="btn-plan primary">Elegir Plan</button>
+        </div>
+        <div class="pricing-card">
+            <div class="plan-name">Gestión Labs</div>
+            <div class="plan-price"><sup>$</sup>1,118</div>
+            <div class="plan-period">MXN / mes</div>
+            <div class="plan-promo">¡20% de descuento incluido!</div>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+                <li><strong style="color:var(--txt1)">Dynamic Panels</strong> — Crecimiento PRO</li>
+                <li><strong style="color:var(--txt1)">Delivery In-Transit</strong> — Transit PRO</li>
+                <li>La mejor gestión con ambos programas</li>
+            </ul>
+            <button class="btn-plan">Obtener Paquete</button>
+        </div>
+    </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal-login" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" id="close-login">&times;</span>
+        <h2 class="modal-title" id="form-title">Iniciar sesión</h2>
+        <form id="auth-form" class="auth-form" onsubmit="return false">
+            <div class="input-group" id="group-nombre" style="display:none">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" placeholder="Ingresa tu nombre">
+            </div>
+            <div class="input-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" placeholder="ejemplo@empresa.com">
+            </div>
+            <div class="input-group">
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" placeholder="••••••••">
+            </div>
+            <button type="submit" class="btn-submit" id="btn-submit-form">Entrar a mi Panel</button>
+        </form>
+        <p class="toggle-text">
+            <span id="toggle-question">¿No tienes cuenta?</span>
+            <a href="#" id="toggle-form"> Regístrate aquí</a>
+        </p>
+    </div>
+</div>
+
+<!-- CHATBOT -->
+<div class="chatbot-wrapper">
+    <button id="chatbot-toggle" class="btn-chatbot-toggle">💬</button>
+    <div id="chatbot-window" class="chatbot-window">
+        <div class="chat-header">
+            <div class="chat-title-group">
+                <span class="status-dot"></span>
+                <h4>Asistente Dynamic</h4>
+            </div>
+            <button id="close-chat" class="btn-close-chat">&times;</button>
+        </div>
+        <div class="chat-body" id="chat-body">
+            <div class="mensaje mensaje-bot">¡Hola! Soy la IA de soporte. ¿En qué te ayudo hoy?</div>
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Escribe tu mensaje..." autocomplete="off">
+            <button id="btn-enviar-msg">&#10148;</button>
+        </div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
