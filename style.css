@@ -214,8 +214,9 @@ nav ul { display:flex; list-style:none; gap:28px; flex:2; justify-content:center
 .faq-a p { font-size:14.5px; color:var(--txt2); line-height:1.75; font-weight:300; }
 
 /* MODAL */
-.modal { display:none; position:fixed; z-index:2000; inset:0; background:rgba(0,0,0,0.72); backdrop-filter:blur(8px); justify-content:center; align-items:center; }
-.modal-content { background:var(--surface2); padding:48px; border-radius:20px; width:90%; max-width:440px; position:relative; border:1px solid var(--borde2); box-shadow:0 40px 80px rgba(0,0,0,0.4); transition:background 0.35s,border-color 0.35s; }
+.modal { display:none; position:fixed; z-index:2000; inset:0; background:rgba(0,0,0,0.72); backdrop-filter:blur(8px); justify-content:center; align-items:flex-start; overflow-y:auto; padding:60px 16px; }
+.modal-content { background:var(--surface2); padding:40px 44px; border-radius:20px; width:100%; max-width:480px; position:relative; border:1px solid var(--borde2); box-shadow:0 40px 80px rgba(0,0,0,0.4); transition:background 0.35s,border-color 0.35s; margin:auto; }
+body.modal-open { overflow:hidden; }
 .close-btn { position:absolute; top:18px; right:22px; color:var(--txt3); font-size:28px; cursor:pointer; line-height:1; transition:color 0.2s; }
 .close-btn:hover { color:var(--naranja); }
 .modal-title { font-family:var(--serif); color:var(--txt1); font-size:30px; font-weight:400; margin-bottom:28px; }
@@ -508,4 +509,118 @@ body.light .footer { background: #1A1714; }
     .team-grid { grid-template-columns: 1fr 1fr; }
     .footer-top { grid-template-columns: 1fr; }
     .footer-bottom { flex-direction: column; text-align: center; }
+}
+
+/* ═══ MODAL AUTH RENOVADO ═══ */
+.auth-tabs-nav {
+    display: flex;
+    gap: 0;
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--borde);
+}
+.auth-tab-btn {
+    flex: 1;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 12px 0;
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--txt2);
+    cursor: pointer;
+    transition: color 0.2s, border-color 0.2s;
+    margin-bottom: -1px;
+}
+.auth-tab-btn.active {
+    color: var(--naranja);
+    border-bottom-color: var(--naranja);
+}
+.auth-form-sub {
+    font-size: 13.5px;
+    color: var(--txt2);
+    margin-bottom: 22px;
+    font-weight: 300;
+}
+.input-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+.input-pass-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.input-pass-wrap input {
+    width: 100%;
+    padding-right: 42px;
+}
+.btn-toggle-pass {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    opacity: 0.5;
+    transition: opacity 0.2s;
+    padding: 0;
+    line-height: 1;
+}
+.btn-toggle-pass:hover { opacity: 1; }
+.req { color: var(--naranja); }
+
+/* Barra de fuerza de contraseña */
+.pass-strength {
+    height: 3px;
+    background: var(--borde);
+    border-radius: 10px;
+    margin: -8px 0 16px;
+    overflow: hidden;
+}
+.pass-strength-bar {
+    height: 100%;
+    width: 0;
+    border-radius: 10px;
+    transition: width 0.3s, background 0.3s;
+}
+
+/* Errores y éxito */
+.auth-error {
+    background: rgba(220, 53, 69, 0.08);
+    border: 1px solid rgba(220, 53, 69, 0.25);
+    color: #e05a67;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+.auth-success {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(46, 204, 113, 0.08);
+    border: 1px solid rgba(46, 204, 113, 0.25);
+    color: #2ECC71;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 16px;
+}
+.success-icon {
+    width: 24px; height: 24px;
+    background: #2ECC71;
+    color: white;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 700;
+    flex-shrink: 0;
+}
+.hidden { display: none !important; }
+
+@media (max-width: 480px) {
+    .input-row { grid-template-columns: 1fr; }
+    .modal-content { padding: 32px 24px; }
 }
